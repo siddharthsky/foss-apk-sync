@@ -31,14 +31,14 @@
     "version_trim": 20
   },
   {
-    "name": "MiXplorer",
-    "icon": "https://i.ibb.co/zTM9ydzn/mixp.png",
-    "pkg": "com.mixplorer",
-    "kind": "phone",
-    "version_file": "mixplorer.version",
-    "type": "github",
-    "repo": "driftywinds/mixplorer-releases",
-    "asset_regex": "MiXplorer.*\\.apk"
+  "name": "MiXplorer",
+  "icon": "https://i.ibb.co/zTM9ydzn/mixp.png",
+  "pkg": "com.mixplorer",
+  "kind": "phone",
+  "version_file": "mixplorer.version",
+  "type": "github",
+  "repo": "driftywinds/mixplorer-releases",
+  "asset_regex": "^MiXplorer[ _]v\\d+\\.\\d+\\.\\d+_ ?B\\d+\\.apk$"
   },
   {
     "name": "SmartTube",
