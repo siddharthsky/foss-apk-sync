@@ -54,8 +54,8 @@
   "icon": "https://i.ibb.co/KcKgWxy5/stubebeta.png",
   "pkg": "org.smarttube.beta",
   "kind": "tv",
-  "version": "32.87",
-  "url": "https://github.com/yuliskov/SmartTube/releases/download/32.87/SmartTube_beta_32.87_universal.apk",
+  "version": "32.93",
+  "url": "https://github.com/yuliskov/SmartTube/releases/download/32.93/SmartTube_beta_32.93_universal.apk",
   "source": "https://github.com/yuliskov/SmartTube"
 }
 ,
@@ -74,8 +74,8 @@
   "icon": "https://i.ibb.co/JFMQSZPJ/Micro-Gre.png",
   "pkg": "app.revanced.android.gms",
   "kind": "phone",
-  "version": "7.5.0",
-  "url": "https://github.com/MorpheApp/MicroG-RE/releases/download/7.5.0/microg-7.5.0-noicon.apk",
+  "version": "7.6.0",
+  "url": "https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.0/microg-7.6.0-noicon.apk",
   "source": "https://github.com/MorpheApp/MicroG-RE"
 }
 ,
@@ -84,8 +84,8 @@
   "icon": "https://i.ibb.co/JFMQSZPJ/Micro-Gre.png",
   "pkg": "app.revanced.android.gms",
   "kind": "phone",
-  "version": "7.5.0",
-  "url": "https://github.com/MorpheApp/MicroG-RE/releases/download/7.5.0/microg-7.5.0-noicon-arm64-v8a.apk",
+  "version": "7.6.0",
+  "url": "https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.0/microg-7.6.0-noicon-arm64-v8a.apk",
   "source": "https://github.com/MorpheApp/MicroG-RE"
 }
 ,
@@ -94,8 +94,8 @@
   "icon": "https://i.ibb.co/vxqnF3b5/Aerial-Views.png",
   "pkg": "com.neilturner.aerialviews",
   "kind": "tv",
-  "version": "1.9.0",
-  "url": "https://github.com/theothernt/AerialViews/releases/download/1.9.0/aerial-views-1.9.0.apk",
+  "version": "1.9.1",
+  "url": "https://github.com/theothernt/AerialViews/releases/download/1.9.1/aerial-views-1.9.1.apk",
   "source": "https://github.com/theothernt/AerialViews"
 }
 ,
