@@ -11,12 +11,12 @@ Auto-updated weekly via GitHub Actions.
 | **SmartTube** | 32.80s | [Download APK](https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_universal.apk) | 22-11-2026 |
 | **SmartTube Beta** | 32.93 | [Download APK](https://github.com/yuliskov/SmartTube/releases/download/32.93/SmartTube_beta_32.93_universal.apk) | 10-12-2026 |
 | **YouTube Morphe** | all | [Download APK](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-morphe.apk) | 19-09-2026 |
-| **MicroG-RE** | 7.6.0 | [Download APK](https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.0/microg-7.6.0-noicon.apk) | 10-12-2026 |
-| **MicroG-RE ARM64** | 7.6.0 | [Download APK](https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.0/microg-7.6.0-noicon-arm64-v8a.apk) | 10-12-2026 |
+| **MicroG-RE** | 7.6.1 | [Download APK](https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.1/microg-7.6.1-noicon.apk) | 13-12-2026 |
+| **MicroG-RE ARM64** | 7.6.1 | [Download APK](https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.1/microg-7.6.1-noicon-arm64-v8a.apk) | 13-12-2026 |
 | **AerialViews** | 1.9.1 | [Download APK](https://github.com/theothernt/AerialViews/releases/download/1.9.1/aerial-views-1.9.1.apk) | 10-12-2026 |
 | **JTV-GO Server** | v1.2.0 | [Download APK](https://github.com/JioTV-Go/jiotv_go_app/releases/download/v1.2.0/JTV-GO-Server-v1.2.0-release.apk) | 19-09-2026 |
 | **Seal** | v1.13.1 | [Download APK](https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-universal-release.apk) | 19-09-2026 |
-| **Local Send** | v1.19.0 | [Download APK](https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-android-google-play.apk) | 25-11-2026 |
+| **Local Send** | v1.19.1 | [Download APK](https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-google-play.apk) | 13-12-2026 |
 
 ## 🔗 Sources
 - https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root
