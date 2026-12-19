@@ -1,21 +1,11 @@
 [
 {
-  "name": "Metrolist w/ Cast",
-  "icon": "https://i.ibb.co/PZmYBVJ4/metro.png",
-  "pkg": "com.metrolist.music",
-  "kind": "phone",
-  "version": "v14.1.0",
-  "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/Metrolist-with-Google-Cast.apk",
-  "source": "https://github.com/MetrolistGroup/Metrolist"
-}
-,
-{
   "name": "Metrolist",
   "icon": "https://i.ibb.co/PZmYBVJ4/metro.png",
   "pkg": "com.metrolist.music",
   "kind": "phone",
-  "version": "v14.1.0",
-  "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/Metrolist.apk",
+  "version": "v14.2.0",
+  "url": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist.apk",
   "source": "https://github.com/MetrolistGroup/Metrolist"
 }
 ,
@@ -34,8 +24,8 @@
   "icon": "https://i.ibb.co/zTM9ydzn/mixp.png",
   "pkg": "com.mixplorer",
   "kind": "phone",
-  "version": "v6.72.0_B26121320",
-  "url": "https://github.com/driftywinds/mixplorer-releases/releases/download/v6.72.0_B26121320/MiXplorer_v6.72.0_B26121320.apk",
+  "version": "v6.72.2_B26121710",
+  "url": "https://github.com/driftywinds/mixplorer-releases/releases/download/v6.72.2_B26121710/MiXplorer_v6.72.2_B26121710.apk",
   "source": "https://github.com/driftywinds/mixplorer-releases"
 }
 ,
@@ -44,8 +34,8 @@
   "icon": "https://i.ibb.co/dFn1RVc/stube.jpg",
   "pkg": "org.smarttube.stable",
   "kind": "tv",
-  "version": "32.97s",
-  "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_universal.apk",
+  "version": "32.99s",
+  "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk",
   "source": "https://github.com/yuliskov/SmartTube"
 }
 ,
@@ -54,8 +44,8 @@
   "icon": "https://i.ibb.co/KcKgWxy5/stubebeta.png",
   "pkg": "org.smarttube.beta",
   "kind": "tv",
-  "version": "32.97",
-  "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97/SmartTube_beta_32.97_universal.apk",
+  "version": "32.99",
+  "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99/SmartTube_beta_32.99_universal.apk",
   "source": "https://github.com/yuliskov/SmartTube"
 }
 ,
